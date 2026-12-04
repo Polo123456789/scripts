@@ -9,7 +9,7 @@ commands=(
 )
 
 float_term() {
-    kitty --class psFloatingControl "$@"
+    ghostty --class=com.pablo.psFloatingControl -e "$@"
 }
 
 summarize_update_logs() {
